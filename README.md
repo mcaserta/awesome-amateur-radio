@@ -82,10 +82,12 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [HF Propagation](https://www.voacap.com/)
 - [Introduction to HF Radio Propagation](https://www.sws.bom.gov.au/Educational/5/2/2)
 - [MUF](https://prop.kc2g.com/)
+- [RF-Propagation and LoS Plugin for QGIS](https://plugins.qgis.org/plugins/waveshed/)
 - [Reverse Beacon Network](http://www.reversebeacon.net/)
 - [Solar Terrestrial Data](http://www.hamqsl.com/solarvhf.php)
 - [Space Weather Parameters and Propagation](http://k9la.us/Jun21_Space_Weather_Parameters_and_Propagation_-_revised_1Jun2021.pdf)
 - [VOACAP](https://www.voacap.com/)
+- [Waveshed](https://waveshed.io/simulate) - Line-of-sight and RF coverage maps (ITM)
 - [What is Radio Propagation?](https://www.electronics-notes.com/articles/antennas-propagation/propagation-overview/basics.php)
 
 ## Equipment (Rigs)
