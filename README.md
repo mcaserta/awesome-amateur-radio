@@ -167,6 +167,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [Learn CW Online](https://lcwo.net)
 - [Learning CW](http://kn3b.com/learning-cw-morse-code.html)
 - [Morse Code Audio](https://morse-code-audio.com) - Free browser Morse code translator with audio playback, printable chart, alphabet mnemonics, Koch-style trainer and a five-question quiz.
+- [MorseAtlas](https://morseatlas.com) - Local-first browser Morse suite with bidirectional translator, 40-lesson Koch/Farnsworth trainer, WAV export, printable vector PDF chart, and zero-upload audio/MP4, flashing-light/camera, and image decoders.
 - [MorseCodeNow](https://morsecodenow.com) - Free text-to-Morse and Morse-to-text tool with audio, full chart and tattoo designs.
 - [MorsePass](https://morsepass.com) - Free in-browser Koch/Farnsworth trainer, translator audio, WAV export and 2026 FCC exam practice.
 - [Morse Runner](http://dxatlas.com/MorseRunner/)
