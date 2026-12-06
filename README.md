@@ -173,7 +173,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [Morse Translator](https://morsetranslator.me) — Browser-based text-to-Morse and Morse-to-text translator with real-time conversion, audio playback and adjustable speed.
 - - [MorseSnap](https://morsesnap.com/) - Free browser Morse code translator with audio playback, alphabet practice and an audio file decoder.
 - [Online Morse Code](https://onlinemorsecode.com/) - Free browser-based Morse code translator with adjustable-speed CW audio, WAV download, audio decoding, printable chart and learning guides.
-- [Seiuchy](https://seiuchy.macache.com/)
+- [Morse Code Machine](https://translatorcodemorse.com/morse-code-machine/)
 - [SimpleMorse](https://simplemorse.com/) - Free browser Morse translator with sound and light, mic/file decoder and Koch trainer.
 - [Straight Key Century Club](http://www.skccgroup.com/)
 - [Zen and the Art of Radiotelegraphy](https://www.qsl.net/ik0ygj/enu/index.html)
@@ -366,7 +366,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [koch-morse-data](https://github.com/simplemorse/koch-morse-data) - CC0 Koch lesson order, Morse codes and practice words grouped by lesson, as JSON and CSV.
 - [Morse Runner](http://dxatlas.com/MorseRunner/)
 - [Morse Translator](https://morsetranslator.me) — Browser-based text-to-Morse and Morse-to-text translator with real-time conversion, audio playback and adjustable speed.
-- [Seiuchy](https://seiuchy.macache.com/)
+- [Morse Code Machine](https://translatorcodemorse.com/morse-code-machine/)
 
 ### Logging Software
 - [ADIF Master](https://www.adifmaster.com/) - ADIF log file editor and converter (Windows, paid)
