@@ -177,7 +177,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [SimpleMorse](https://simplemorse.com/) - Free browser Morse translator with sound and light, mic/file decoder and Koch trainer.
 - [Straight Key Century Club](http://www.skccgroup.com/)
 - [Zen and the Art of Radiotelegraphy](https://www.qsl.net/ik0ygj/enu/index.html)
-- [Morse Code Translator ](https://morsecodeworld.com) — Browser-based Morse code decoder supporting text, audio files, and photos.
+- [Morse Code Translator](https://translatorcodemorse.com/) — Browser-based Morse code decoder supporting text, audio files, and photos.
 
 ## Satellites
 
