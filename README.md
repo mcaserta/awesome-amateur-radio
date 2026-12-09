@@ -359,6 +359,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 > For digital mode software (FT8, WSJT-X, etc.), see the [Digital Modes](#digital-modes) section.
 
 ### SDR Software
+- [Antennaut](https://antennaut.com) - SDR receiver with nearly 300 decoders, logbook and maps; works offline (Chrome/Edge, Windows, macOS, Linux, free)
 - [DragonOS](https://cemaxecuter.com/) - Linux-based SDR operating system (Linux, free)
 - [hdsdr](http://hdsdr.de/) - Software defined radio application (Windows, free)
 - [OpenWebRX](https://www.openwebrx.de/) - Multi-user SDR receiver (Linux, free)
