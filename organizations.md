@@ -47,7 +47,7 @@ National and international amateur radio organizations, regulatory bodies, and b
 
 ### France 🇫🇷
 
-- [REF](https://www.ref-union.org/) - Réseau des Émetteurs Français
+- [REF](https://www.r-e-f.org/) - Réseau des Émetteurs Français
 - [URC](https://www.urc.asso.fr/) - Union des Radio-Clubs
 
 ### Germany 🇩🇪
