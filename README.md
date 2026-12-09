@@ -444,6 +444,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [Low-Pass Filter Designs](https://www.sotabeams.co.uk/content/LPF-DESIGNS.pdf)
 - [Meteorological Radiosondes Database](https://radiosondy.info/)
 - [Military Time Tools](https://militarytimetools.com) - Live UTC clock, UTC converter and printable phonetic alphabet chart
+- [NATO Phonetic Alphabet Translator](https://timetotime.net/text-to-nato-alphabet/) - Spells text in ICAO/NATO phonetics and decodes it back
 - [Q Code](https://en.wikipedia.org/wiki/Q_code)
 - [QRZ](https://www.qrz.com/)
 - [Radio Museum](https://www.radiomuseum.org/?language_id=2)
