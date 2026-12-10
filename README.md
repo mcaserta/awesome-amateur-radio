@@ -185,6 +185,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [kiwisdr](http://kiwisdr.com/)
 - [OpenWebRX](https://www.openwebrx.de/)
 - [Receiver Book](https://www.receiverbook.de/)
+- [SkyDial](https://skydialradio.com) - Listen to public KiwiSDRs worldwide from a browser or phone (free)
 - [WebSDR](http://www.websdr.org/)
 
 ## Organizations and Regulation
