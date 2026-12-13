@@ -144,6 +144,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 
 ## Morse Code (CW)
 
+- [Conspecto Morse](https://conspecto.org/morse) - Learn five letters, then decode a lighthouse signal in a free browser lesson.
 - [CWops](https://cwops.org/)
 - [FOC Guide to Morse Code Proficiency](https://www.g4ifb.com/FOC_Guide_to_Morse_Code_Proficiency.pdf)
 - [IZ2UUF Koch Android App](https://play.google.com/store/apps/details?id=net.iz2uuf.cwkoch)
