@@ -144,6 +144,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 
 ## Morse Code (CW)
 
+- [Can you spot CQ?](https://www.blackravenai.com/apps/circuit-quest/morse/) - Tell CQ from QC by ear or by light in three free rounds, with a paper exercise for clubs.
 - [Conspecto Morse](https://conspecto.org/morse) - Learn five letters, then decode a lighthouse signal in a free browser lesson.
 - [CWops](https://cwops.org/)
 - [FOC Guide to Morse Code Proficiency](https://www.g4ifb.com/FOC_Guide_to_Morse_Code_Proficiency.pdf)
