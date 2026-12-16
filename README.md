@@ -398,6 +398,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [Capxule Ham Radio Practice Tests](https://capxule.com/tests/category/amateur-radio) - Technician, General and Extra practice exams from the official question pools (free)
 - [GROL Practice Test](https://sentry-grol.judestrahm.workers.dev/) - FCC GROL Element 1 and 3 practice questions with explanations (free sample, paid full bank)
 - [HamExam.org](https://hamexam.org/) - Free practice exams for US licenses (free)
+- [HamFirst](https://hamfirst.com/) - Free FCC practice exams for Technician, General and Extra plus Morse trainer, antenna calculators and band plan reference tools (free)
 - [HamStudy.org](https://hamstudy.org/) - Interactive study tools and practice exams (free)
 - [HamTestOnline](https://www.hamtestonline.com/) - Comprehensive online courses (paid)
 - [QRZ Practice Exams](https://www.qrz.com/hamtest/) - Free practice tests (free)
