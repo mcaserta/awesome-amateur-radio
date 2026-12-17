@@ -185,6 +185,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [hdsdr](http://hdsdr.de/)
 - [kiwisdr](http://kiwisdr.com/)
 - [OpenWebRX](https://www.openwebrx.de/)
+- [QuartzLab](https://github.com/nazeeh111/QuartzLab) - Receive-only RF instrument for SigMF recordings and synthetic I/Q with calibration-aware measurement uncertainty on CPU
 - [Receiver Book](https://www.receiverbook.de/)
 - [SkyDial](https://skydialradio.com) - Listen to public KiwiSDRs worldwide from a browser or phone (free)
 - [WebSDR](http://www.websdr.org/)
