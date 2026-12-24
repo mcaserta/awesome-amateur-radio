@@ -188,6 +188,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [OpenWebRX](https://www.openwebrx.de/)
 - [QuartzLab](https://github.com/nazeeh111/QuartzLab) - Receive-only RF instrument for SigMF recordings and synthetic I/Q with calibration-aware measurement uncertainty on CPU
 - [Receiver Book](https://www.receiverbook.de/)
+- [Shramko Analog FPV Link](https://github.com/AndriiShramko/shramko-analog-fpv-link) - Open analog 5.8 GHz FM video (NTSC) decoder with five real I/Q recordings to run it on, no radio needed
 - [SkyDial](https://skydialradio.com) - Listen to public KiwiSDRs worldwide from a browser or phone (free)
 - [WebSDR](http://www.websdr.org/)
 
