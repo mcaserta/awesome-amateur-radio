@@ -41,6 +41,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [MFJ-2286](https://mfjenterprises.com/products/mfj-2286)
 - [Momobeam](https://momobeam.eu/)
 - [Moxon](http://moxonantennaproject.net/)
+- [RadioBook Antenna Workshop](https://radiobook.ca/antennas/) - Free browser-based antenna and feedline planning tools (public beta).
 - [Spiderbeam](https://www.spiderbeam.com/)
 - [Squid pole verticals](http://perite.vk7jj.com/vk7jj/squidpoles.html)
 - [Tecsun AN200 auto sintonizzabile Mediumwave MW Loop Antenna DESKTOP Portable](https://www.amazon.it/dp/B00BI9WMQM)
@@ -147,6 +148,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 
 - [Conspecto Morse](https://conspecto.org/morse) - Learn five letters, then decode a lighthouse signal in a free browser lesson.
 - [CWops](https://cwops.org/)
+- [CWTrainerZero](https://github.com/gregweir/CWTrainerZero) - Offline Morse copying practice for the Linux Cardputer Zero.
 - [FOC Guide to Morse Code Proficiency](https://www.g4ifb.com/FOC_Guide_to_Morse_Code_Proficiency.pdf)
 - [IZ2UUF Koch Android App](https://play.google.com/store/apps/details?id=net.iz2uuf.cwkoch)
 - [Koch](https://stendec.io/morse/koch.html)
@@ -396,11 +398,13 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [ARRL Getting Started](http://www.arrl.org/getting-started) - Beginner's guide from ARRL
 - [Ham Radio School](https://hamradioschool.com/) - Educational resources for new hams
 - [KB6NU's Ham Radio Study Guides](https://www.kb6nu.com/study-guides/) - Free study guides for US licenses
+- [RadioBook Game Suite](https://radiobook.ca/) - Free browser-based radio simulations, no account required.
 
 ### License Exam Preparation
 - [AA9PW FCC Exam Practice](https://www.aa9pw.com/) - Online practice exams (free)
 - [Capxule Ham Radio Practice Tests](https://capxule.com/tests/category/amateur-radio) - Technician, General and Extra practice exams from the official question pools (free)
 - [GROL Practice Test](https://sentry-grol.judestrahm.workers.dev/) - FCC GROL Element 1 and 3 practice questions with explanations (free sample, paid full bank)
+- [Ham Exam Trainer](https://radiobook.ca/trainer/) - Free Canadian and U.S. amateur radio exam practice.
 - [HamExam.org](https://hamexam.org/) - Free practice exams for US licenses (free)
 - [HamFirst](https://hamfirst.com/) - Free FCC practice exams for Technician, General and Extra plus Morse trainer, antenna calculators and band plan reference tools (free)
 - [HamStudy.org](https://hamstudy.org/) - Interactive study tools and practice exams (free)
