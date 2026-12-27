@@ -421,6 +421,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [Contest Calendar](https://www.contestcalendar.com/)
 - [DX Zone](https://www.dxzone.com/)
 - [Everything You Need to Know About USB and Serial Interfaces](https://www.kkn.net/~n6tv/N6TV_Dayton_2019_Everything_USB.pdf)
+- [Fallback Atlas FCC Radio License & Band Finder](https://fallbackatlas.com/license-finder/) - Interactive guide to FCC Part 97 amateur rules alongside FRS, GMRS, MURS, CB and Marine VHF
 - [G5RV Biography](http://www.astrosurf.com/luxorion/Radio/g5rv-biography-mercury.pdf)
 - [GMRS: Basic Radio Communications](https://www.k0nr.com/wordpress/2021/07/use-gmrs/)
 - [Guide to RFI, Ferrites, Baluns, and Audio Interfacing](http://audiosystemsgroup.com/RFI-Ham.pdf)
