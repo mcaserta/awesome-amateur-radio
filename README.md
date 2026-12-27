@@ -383,6 +383,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 ### Emergency and Public Service
 - [ARES](http://www.arrl.org/ares) - Amateur Radio Emergency Service (ARRL)
 - [EmComm](https://www.arrl.org/emergency-communications) - ARRL Emergency Communications
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) - Size a generator for emergency station and home loads (free, no sign-up)
 - [RACES](http://www.usraces.org/) - Radio Amateur Civil Emergency Service
 - [Skywarn](https://www.weather.gov/skywarn/) - National Weather Service storm spotter program
 - [Winlink](https://winlink.org/) - Worldwide radio email system
