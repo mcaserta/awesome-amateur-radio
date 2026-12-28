@@ -65,6 +65,7 @@ A curated collection of awesome amateur radio resources, links and tools.
 - [AetherWeather](https://geebs369.github.io/realaether/) - Live NOAA SWPC Kp, solar wind, flares, and aurora outlook, plus Sky Companion
 - [DX Info Centre](https://www.dxinfocentre.com/)
 - [DX Maps](https://www.dxmaps.com/)
+- [DXLook](https://dxlook.com/) - Live HF/VHF spot map with MUF, VOACAP and space weather (web-based, free)
 - [Fast Track to Understanding Ham Radio Propagation](https://www.amazon.com/dp/B07MYNK1GL)
 - [HF Propagation](https://www.voacap.com/)
 - [Introduction to HF Radio Propagation](https://www.sws.bom.gov.au/Educational/5/2/2)
